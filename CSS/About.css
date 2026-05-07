@@ -1,0 +1,380 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    color: #212530;
+}
+
+h1, h2, h3, .greeting, .name, .edu-items-grid h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+}
+
+p, a, span {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+}
+
+.nav-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #959397;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 5%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    background-color: #C4F6FF;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #212530;
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #212530;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:active, .nav-links a:focus {
+    color: #e42e89;
+}
+
+.home-btn {
+    background-color: #C1F2B3;
+    border: 1px solid #777;
+    padding: 12px 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-btn a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home-btn:hover {
+    background-color: #b0e6a1;
+    transform: scale(1.05);
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.about-me-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3%;
+    margin-top: 3%;
+    background: linear-gradient(to left, #7FD5E5 0%, #FFFFFF 100%);
+    margin-bottom: 3%;
+}
+
+.about-image img{
+    width: 38vw;
+    height: 85vh;
+} 
+
+.career-container{
+    padding: 0 8%;
+}
+
+.btn-container { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    width: 100%;
+}
+
+.btn-container button {
+    background-color: #C1F2B3;
+    border: 1px solid #777;
+    padding: 12px 60px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    color: #000;
+    transition: 0.3s ease;
+}
+
+.btn-container button:hover {
+    background-color: #b0e6a1;
+    transform: scale(1.05);
+}
+
+.btn-container button a {
+    text-decoration: none;
+    color: #000;
+}
+
+.edu-cert-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #00BCD5;
+    padding: 2%;
+    width: 100%;
+}
+.edu-block{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.edu-items-grid{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+    width: 100%;
+}
+
+.edu-item-light{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 3%;
+    gap: 10%;
+    width: 100%;
+    background-color: #C4F6FF;
+    margin-top: 2%;
+}
+
+.edu-item-dark{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    padding: 3%;
+    gap: 10%;
+    background-color: #92EEFF;
+    margin-top: 2%;
+    
+
+}
+
+.edu-time-light{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 3%;
+    background-color: #C4F6FF;
+    margin-top: 2%;
+    
+}
+
+
+.edu-items-grid img{
+    width: 10vw;
+    height: 15vh;
+}
+
+.cert-block{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3%;
+}
+
+.cert-grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 2%;
+    gap: 5%;
+    
+}
+
+.cert-grid img{
+    width: 25vw;
+    height: 35vh;
+    box-shadow: 2px 2px 3px black;
+}
+
+.cert-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    text-align: center;
+    margin-bottom: 3%;
+}
+
+.cert-card h2, h3{
+    margin-bottom: 0;
+}
+
+.cert-card p{
+    line-height: 1.5;
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: linear-gradient(to right, white 0%, #C4F6FF 100%);
+
+    
+}
+
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5%;
+    width: 100%;
+}
+
+
+.footer-brand a img{
+    width: 20vw;
+    height: 15vh;
+}
+
+.footer-social-icons a img{ 
+    border-radius: 20px;
+    margin-left: 2%;
+    width: 3vw;
+    height: 6vh;
+}
+
+@media screen and (max-width: 1024px) {
+    .about-me-container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px; 
+    }
+
+    .about-image img {
+        width: 70vw;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .cert-card {
+        width: 80%;
+    }
+
+    .cert-grid img {
+        width: 60vw;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .nav-head {
+        flex-direction: column;
+        padding: 15px;
+        position: relative; 
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .edu-item-light, 
+    .edu-item-dark, 
+    .edu-time-light {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .edu-items-grid img {
+        width: 30vw;
+        height: auto;
+    }
+
+    .cert-card {
+        width: 100%;
+    }
+
+    .cert-grid img {
+        width: 80vw;
+        height: auto;
+    }
+
+    .btn-container button {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-brand a img {
+        width: 50vw;
+        height: auto;
+    }
+
+    .footer-social-icons a img {
+        width: 40px;
+        height: 40px;
+    }
+}

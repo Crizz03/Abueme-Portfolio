@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.nav-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #959397;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 5%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    background-color: #C4F6FF;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #212530;
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #212530;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:active, .nav-links a:focus {
+    color: #e42e89;
+}
+
+.home-btn {
+    background-color: #C1F2B3;
+    border: 1px solid #777;
+    padding: 12px 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-btn a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home-btn:hover {
+    background-color: #b0e6a1;
+    transform: scale(1.05);
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+
+
+.experience-page {
+    padding-top: 3%;
+}
+
+.experience-header {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.experience-header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.highlight {
+    color: #00BCD5;
+}
+
+.exp-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.exp-row {
+    display: flex;
+    width: 100%;
+    min-height: 500px;
+    align-items: stretch;
+}
+
+.exp-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.exp-text-box {
+    flex: 0 0 50%;
+    padding: 60px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.blue-bg {
+    background-color: #8FD9ED;
+}
+
+.light-blue-bg {
+    background-color: #DEF9FF;
+}
+
+.exp-img-box {
+    flex: 0 0 50%;
+    overflow: hidden;
+}
+
+.exp-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.company-logo {
+    width: 70px;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+.logo-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.small-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.exp-text-box h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.company-info {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.exp-text-box ul {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 95%;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.exp-text-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: linear-gradient(to right, white 0%, #C4F6FF 100%);
+
+    
+}
+
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5%;
+    width: 100%;
+}
+
+
+.footer-brand a img{
+    width: 20vw;
+    height: 15vh;
+}
+
+.footer-social-icons a img{ 
+    border-radius: 20px;
+    margin-left: 2%;
+    width: 3vw;
+    height: 6vh;
+}
+
+
+@media screen and (max-width: 768px) {
+    .nav-head {
+        flex-direction: column;
+        padding: 15px;
+        position: relative; 
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .exp-row, .exp-row:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .exp-img-box, .exp-text-box {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .exp-text-box {
+        padding: 40px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-brand a img {
+        width: 50vw;
+        height: auto;
+    }
+
+    .footer-social-icons a img {
+        width: 40px;
+        height: 40px;
+    }
+}

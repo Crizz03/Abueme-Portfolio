@@ -1,0 +1,274 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.nav-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #959397;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 5%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    background-color: #C4F6FF;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #212530;
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #212530;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:active, .nav-links a:focus {
+    color: #e42e89;
+}
+
+.home-btn {
+    background-color: #C1F2B3;
+    border: 1px solid #777;
+    padding: 12px 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-btn a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home-btn:hover {
+    background-color: #b0e6a1;
+    transform: scale(1.05);
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+
+.core-skills-section {
+    padding-top: 5%;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.skills-heading {
+    font-family: 'Tangerine', cursive;
+    font-size: 55px;
+    margin-bottom: 40px;
+}
+
+.highlight {
+    color: #00BCD5;
+}
+
+.skills-flex-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-block {
+    display: flex;
+    align-items: center;
+    width: 450px;
+    text-align: left;
+}
+
+.skill-thumb img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.skill-text h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.skill-text ul {
+    margin: 10px 0 0 0;
+    padding-left: 20px;
+    color: #555;
+}
+
+.btn-container {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.learn-btn {
+    background-color: #E2F9C2;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.learn-btn:hover {
+    background-color: #d4f0a8;
+}
+
+.tech-expertise-section {
+    padding: 60px 20px;
+}
+
+.tech-container {
+    border: 10px solid #C4F6FF;
+    padding: 40px;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tech-heading {
+    color: #00BCD5;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.tech-image-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tech-image-wrapper img {
+    width: 90%;
+    height: auto;
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: linear-gradient(to right, white 0%, #C4F6FF 100%);
+
+    
+}
+
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5%;
+    width: 100%;
+}
+
+
+.footer-brand a img{
+    width: 20vw;
+    height: 15vh;
+}
+
+.footer-social-icons a img{ 
+    border-radius: 20px;
+    margin-left: 2%;
+    width: 3vw;
+    height: 6vh;
+}
+
+@media screen and (max-width: 768px) {
+    .nav-head { flex-direction: column; padding: 15px; }
+    .nav-container { flex-direction: column; gap: 15px; margin-top: 10px; }
+    .nav-links { gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+    .skills-container{
+        padding: 15% 2%;
+    }
+
+    .skills-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-item {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .tech-container {
+        padding: 20px;
+        border-width: 5px;
+        
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-brand a img {
+        width: 50vw;
+        height: auto;
+    }
+
+    .footer-social-icons a img {
+        width: 40px;
+        height: 40px;
+    }
+}
